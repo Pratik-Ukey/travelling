@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0a0a0a;
+  color: #fff;
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.6);
+  position: sticky;
+  top: 0;
+}
+
+.nav_links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav_links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav_links li a:hover {
+  color: #ff7b00;
+}
+
+.auth_btns a {
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 15px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: 1px solid #ff7b00;
+  transition: 0.3s;
+}
+
+.login_btn {
+  background: #ff7b00;
+  color: #fff;
+}
+
+.login_btn:hover {
+  background: #e66c00;
+}
+
+.register_btn {
+  color: #ff7b00;
+}
+
+.register_btn:hover {
+  background: #ff7b00;
+  color: #fff;
+}
+
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+  min-height: 90vh;
+  gap: 50px;
+}
+
+
+.container_left {
+  flex: 1;
+}
+
+.left_content h4 {
+  color: #ff7b00;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.left_content p {
+  line-height: 1.6;
+  color: #fffdfd;
+}
+
+
+.container_right {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.travel_img {
+  width: 300px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.right_content h1 {
+  font-size: 45px;
+  color: #ff7b00;
+  margin-bottom: 10px;
+}
+
+.right_content h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.right_content p {
+  line-height: 1.6;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+
+.action_btns {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary_btn {
+  background: #ff7b00;
+  color: #fff;
+}
+
+.primary_btn:hover {
+  background: #e66c00;
+}
+
+.secondary_btn {
+  background: transparent;
+  border: 1px solid #ff7b00;
+  color: #ff7b00;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.secondary_btn:hover {
+  background: #ff7b00;
+  color: #fff;
+}
+
+
+.socials img {
+  width: 25px;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+
+.socials img:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .travel_img {
+    width: 250px;
+  }
+}
+
